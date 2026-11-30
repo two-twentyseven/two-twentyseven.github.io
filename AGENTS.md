@@ -6,15 +6,14 @@ A small static personal homepage for **Holden Flett**: a human-readable alternat
 
 ## Voice and tone
 
-- Specific, slightly conversational, a little dry. Explain like a person, not a brand.
-- Prefer concrete decisions and honest limits over “passionate / driven / results-oriented” filler.
-- Don’t invent facts, employers, dates, metrics, or achievements. If unknown, mark `TODO` and ask.
+- **Holden writes the prose.** Agents must not invent polished “personal site” copy. If text is missing, leave `[square brackets describing what belongs here]` and ask Holden to fill it in.
+- Don’t invent facts, employers, dates, metrics, or achievements.
 - Never publish private info (home address, phone, passwords, payment details). No trackers.
 - **No em dashes (—)** in site copy. Use commas, colons, semicolons, or parentheses instead.
 - Say **cycling**, not “riding.”
 - Holden is a **fourth-year** undergrad (class of 2027), not third-year.
-- Working-style line that’s OK to use: digs into the representation before tuning; won’t oversell a thin result. Do **not** joke about lateness on the site.
-- Human bits that matter: endurance sports (run/cycle; Strava currently stale due to injury), coaches running twice a week, board/card games, avid MTG (Limited + EDH), thinks about how the anthropological world works, loves a good Socratic debate, always down for music discourse (AOTY).
+- Do **not** joke about lateness on the site.
+- Facts Holden has approved for possible inclusion (only when he writes the sentences): endurance sports (run/cycle; Strava may be stale due to injury), coaches running twice a week, board/card games, MTG (Limited + EDH), anthropological interests, Socratic debate, music discourse (AOTY).
 
 ## Vibe / design
 

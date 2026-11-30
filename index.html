@@ -4,19 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Holden Flett</title>
-  <meta name="description" content="Holden Flett: data science student at UC San Diego. Games, math, running, and whatever I’m building lately.">
+  <meta name="description" content="[one-line site summary for search/link previews: who you are + what this page is]">
   <meta name="author" content="Holden Flett">
   <link rel="canonical" href="https://two-twentyseven.github.io/">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Holden Flett">
-  <meta property="og:description" content="Data science student at UC San Diego. Games, math, running, and whatever I’m building lately.">
+  <meta property="og:description" content="[same one-line summary as meta description]">
   <meta property="og:url" content="https://two-twentyseven.github.io/">
   <meta property="og:locale" content="en_US">
 
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Holden Flett">
-  <meta name="twitter:description" content="Data science student at UC San Diego. Games, math, running, and whatever I’m building lately.">
+  <meta name="twitter:description" content="[same one-line summary as meta description]">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -41,59 +41,43 @@
     <header class="intro">
       <h1>Holden Flett</h1>
       <p class="lede">
-        I study data science and math at UC San Diego. I like using math to take apart
-        problems (especially games), and I get stuck on the part most people skip: how you
-        represent the thing before you try to learn from it.
+        [2–4 sentences introducing yourself in your own voice: school/major, what you care about working on, what this site is for. Not a LinkedIn headline.]
       </p>
     </header>
 
     <section id="about" aria-labelledby="about-heading">
       <h2 id="about-heading">About</h2>
       <p>
-        Grew up in Berkeley; these days I’m between San Diego and the Bay. I’m a fourth-year
-        undergrad (class of 2027) with a math minor that leans statistics and machine learning.
-        The coursework is more proof-based than people expect from “data science,” which I like.
+        [Where you’re from / where you are now, year in school, major + minor, anything factual about academics you want people to know.]
       </p>
       <p>
-        Outside of school I’m usually running, cycling, or coaching running twice a week.
-        I read endurance physiology papers for fun and turn them into training plans for
-        people: same instinct as explaining a model without sanding off the uncertainty.
-        I also play a lot of board and card games: Magic seriously (Limited and EDH mostly;
-        half hobby, half an excuse to run weird draft stats), plus whatever else is on the table.
-        In the quieter hours I end up thinking about how the anthropological world works:
-        how people organize, argue, and make meaning together.
+        [Life outside school: running, cycling, coaching, board/card games, MTG (Limited/EDH), whatever else. Say it the way you’d say it to a friend.]
       </p>
       <p>
-        If a friend described how I work, it’d be something like: dig into the representation
-        before tuning anything, and don’t oversell a result that barely beats the baseline.
-        Personality-wise, I love a good Socratic debate: pushing on assumptions until the
-        argument actually has to stand up.
+        [How you actually think/work + personality: Socratic debate, skepticism about weak results, whatever you’d stand behind. One short paragraph.]
       </p>
     </section>
 
     <section id="now" aria-labelledby="now-heading">
       <h2 id="now-heading">Now</h2>
       <p>
-        Mostly <a href="https://github.com/two-twentyseven/Hearts-NN">Hearts-NN</a>:
-        trying to get AlphaZero-style tree search to behave in a game where you can’t see
-        everyone’s cards. It’s the project I’ve felt the most agency on; every awkward
-        design choice is mine.
+        [What you’re mostly working on right now.
+        Link: <a href="https://github.com/two-twentyseven/Hearts-NN">Hearts-NN</a>.
+        Why it matters to you / what problem you’re trying to solve. Keep it concrete.]
       </p>
       <figure class="pipeline">
         <img
           src="images/hearts-nn-pipeline.png"
-          alt="Hearts-NN pipeline: partial game state, Bayesian card-location model, world sampler, perfect-information network, vote/aggregate, then output move."
+          alt="[short alt text describing the Hearts-NN pipeline diagram]"
           width="1200"
           height="675"
           loading="lazy">
         <figcaption>
-          Partial info → belief model → sample worlds → perfect-info net → aggregate into a move.
+          [one-line caption for the diagram, in your words]
         </figcaption>
       </figure>
       <p>
-        Trained on 500K+ self-play positions so far; score-prediction error went from about
-        3.1 down to 0.9. Still open: whether world-selection should be learned, and an
-        annoying mismatch between trick-level and game-level rewards.
+        [Current status / results / open questions for Hearts-NN. Numbers only if you’d defend them.]
       </p>
     </section>
 
@@ -106,12 +90,7 @@
           <p class="meta">ML intern / summer 2026 / Berkeley</p>
         </header>
         <p>
-          Small company building a neural net for Vale of Eternity. Training ran as a league:
-          new networks had to beat champion-derived ones or get cut. Fresh nets never closed
-          the gap in time. Turned out game states were bitpacked for storage in a way that
-          erased structure the model needed. I switched the encoding to one-hot and
-          independently-initialized networks started converging within ~5 generations.
-          (Also poked at MCTS self-play bugs and Intel Mac training weirdness.)
+          [What the company/project was, what was broken, what you did, what changed. Your words, not resume-speak.]
         </p>
       </article>
 
@@ -121,16 +100,13 @@
         </header>
         <ul>
           <li>
-            A <a href="https://github.com/two-twentyseven/pytorch-chess-bot">chess bot</a>
-            in PyTorch, mostly to see if I could train something that beats me.
+            [<a href="https://github.com/two-twentyseven/pytorch-chess-bot">chess bot</a>: one sentence on what it is and why you built it]
           </li>
           <li>
-            MTG draft numbers from 17Lands / set data: which cards separate strong players
-            from weak ones, plus some cube clustering with TF-IDF deck vectors.
+            [MTG draft / 17Lands / cube analysis: one sentence on what you looked at]
           </li>
           <li>
-            Years at UC Berkeley youth camps (instructor → office side), and coaching
-            30+ runners on multi-month plans.
+            [UC Berkeley youth camps + running coaching: one sentence on roles/scale, only facts you’d stand behind]
           </li>
         </ul>
       </article>
@@ -138,7 +114,7 @@
 
     <section id="with-others" aria-labelledby="with-others-heading">
       <h2 id="with-others-heading">With others</h2>
-      <p>Collaborative projects: mine in part, not mine alone.</p>
+      <p>[One line: this section is collaborative work, not solo.]</p>
 
       <article class="entry">
         <header>
@@ -150,10 +126,7 @@
           </p>
         </header>
         <p>
-          Class project with friends. “+2.8°C by 2100” doesn’t mean much to most people, so
-          we turned CMIP6 projections into city analogies (San Diego in 2080 feeling like
-          Cairo today). Lots of raw climate data mashed down into a small D3 scrollytelling
-          page, with the model disagreement kept visible instead of hidden.
+          [What the project was, who it was with, what you were trying to show. Your words.]
         </p>
       </article>
 
@@ -165,9 +138,7 @@
           </p>
         </header>
         <p>
-          Group analysis of 1,500+ U.S. power outages: cleaning, justified features,
-          boring-but-honest stats, cross-validated models, interactive plots. Built to be
-          something you could defend to someone outside the team.
+          [What the group did and what you care about people knowing. Your words.]
         </p>
       </article>
     </section>
@@ -175,52 +146,48 @@
     <section id="skills" aria-labelledby="skills-heading">
       <h2 id="skills-heading">Tools I actually use</h2>
       <p>
-        Python and PyTorch for experiments. Probability and stats when I need to know whether
-        a pattern is real. D3 when something should be felt, not just tabulated. NumPy /
-        Pandas / sklearn in the usual ways. A little JavaScript for demos. SQL, R, and Java
-        from school. Currently poking at Dask, AWS, and Linux tooling.
+        [List of tools/languages you actually reach for, ranked or grouped however feels honest. No buzzword cloud.]
       </p>
       <p>
-        The through-line isn’t the stack; it’s caring about what the data still means after
-        you’ve encoded it.
+        [Optional: one sentence on what matters more than the stack, if you want that.]
       </p>
     </section>
 
     <section id="writing" aria-labelledby="writing-heading">
       <h2 id="writing-heading">Writing</h2>
       <p>
-        <a href="writing/">Coming soon</a>: general ideas about the world, until I find a
-        sharper excuse to publish. Project notes might land here too.
+        <a href="writing/">[link label]</a>
+        [what Writing is for / status, e.g. empty for now, topics you might write about]
       </p>
     </section>
 
     <section id="elsewhere" aria-labelledby="elsewhere-heading">
       <h2 id="elsewhere-heading">Elsewhere</h2>
-      <p>Pick the door that matches what you want.</p>
+      <p>[One line intro to the links section, or delete this line.]</p>
       <dl class="elsewhere-list">
         <div>
           <dt><a href="mailto:twoorthreewords@gmail.com">Email</a></dt>
-          <dd>Best for professional contact: jobs, school, anything that should leave a paper trail.</dd>
+          <dd>[when to email you]</dd>
         </div>
         <div>
           <dt><a href="https://www.linkedin.com/in/holden-flett-48a228294/">LinkedIn</a></dt>
-          <dd>The polished work history: roles, dates, and the formal version of what I’ve done.</dd>
+          <dd>[what LinkedIn is for vs this site]</dd>
         </div>
         <div>
           <dt><a href="https://github.com/two-twentyseven">GitHub</a></dt>
-          <dd>Unfiltered repos of projects I’ve worked on: experiments, half-finished ideas, and the stuff that made it far enough to push.</dd>
+          <dd>[what people will find on your GitHub]</dd>
         </div>
         <div>
           <dt>Discord <code>.hol</code></dt>
-          <dd>Message me directly if you just want to chat.</dd>
+          <dd>[when to Discord you]</dd>
         </div>
         <div>
           <dt><a href="https://www.strava.com/athletes/112953038">Strava</a></dt>
-          <dd>Running and cycling when I’m healthy. A bit outdated right now; I’ve been injured and haven’t been posting.</dd>
+          <dd>[what Strava is / note that it’s outdated while injured, if still true]</dd>
         </div>
         <div>
           <dt><a href="https://www.albumoftheyear.org/user/westsidematcha/">Album of the Year</a></dt>
-          <dd>An in-progress record of music I like. Always down for music discourse.</dd>
+          <dd>[what your AOTY profile is / invite to talk music, if you want]</dd>
         </div>
       </dl>
     </section>
