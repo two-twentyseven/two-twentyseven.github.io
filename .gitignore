@@ -1,4 +1,6 @@
 # Keep resume local; do not publish unless Holden asks
 HoldenFlettResume.pdf
 *.pdf
+!files/
+!files/**/*.pdf
 .DS_Store

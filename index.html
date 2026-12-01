@@ -22,6 +22,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.21/dist/katex.min.css" integrity="sha384-zh0CIslj+VczCZtlzBcjt5ppRcsAmDnRem7ESsYwWwg3m/OaJ2l4x7YBZl9Kxxib" crossorigin="anonymous">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -30,10 +31,16 @@
     <nav class="site-nav" aria-label="Primary">
       <a href="#about">About</a>
       <a href="#now">Now</a>
-      <a href="#things">Things I’ve made</a>
-      <a href="#with-others">With others</a>
+      <div class="nav-item has-menu">
+        <a href="#production">Production</a>
+        <ul class="nav-submenu">
+          <li><a href="#autopoietic">Autopoietic</a></li>
+          <li><a href="#sympoietic">Sympoietic</a></li>
+        </ul>
+      </div>
+      <a href="#experience">Experience</a>
       <a href="writing/">Writing</a>
-      <a href="#elsewhere">Elsewhere</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
@@ -81,8 +88,62 @@
       </p>
     </section>
 
-    <section id="things" aria-labelledby="things-heading">
-      <h2 id="things-heading">Things I’ve made</h2>
+    <section id="production" aria-labelledby="production-heading">
+      <h2 id="production-heading">Production</h2>
+
+      <section id="autopoietic" class="production-branch" aria-labelledby="autopoietic-heading">
+        <h3 id="autopoietic-heading">Autopoietic</h3>
+
+        <article class="entry">
+          <header>
+            <h4>Other rabbit holes</h4>
+          </header>
+          <ul>
+            <li>
+              [<a href="https://github.com/two-twentyseven/pytorch-chess-bot">chess bot</a>: one sentence on what it is and why you built it]
+            </li>
+            <li>
+              [<a href="files/powered-cube-analysis.pdf" target="_blank" rel="noopener noreferrer">MTG draft / 17Lands / cube analysis</a>: one sentence on what you looked at]
+            </li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="sympoietic" class="production-branch" aria-labelledby="sympoietic-heading">
+        <h3 id="sympoietic-heading">Sympoietic</h3>
+
+        <article class="entry">
+          <header>
+            <h4>Your City in 2080</h4>
+            <p class="meta">
+              <a href="https://yohannkkwon.github.io/DSC106_Final_Project/">live site</a>
+              /
+              <a href="https://github.com/yohannkkwon/DSC106_Final_Project">repo</a>
+            </p>
+          </header>
+          <p>
+            Convincing people that they should care about 1–3° temperature increases in 50 years is <em>hard</em>, especially when most people can't tell the difference between a 63° day and a 66° day. We mapped CMIP6 climate model projections into tangible, comprehensible consequences stratified city-by-city to make visualizing climate impact easier and less abstract for a non-technical audience.
+          </p>
+        </article>
+
+        <article class="entry">
+          <header>
+            <h4>Power outage analysis</h4>
+            <p class="meta">
+              <a href="https://jocelynng101.github.io/power-outages-analysis/">live site</a>
+              /
+              <a href="https://github.com/two-twentyseven/power-outages-analysis">repo</a>
+            </p>
+          </header>
+          <p>
+            Jocelyn and I perform a documented statistical deconstruction of 2000–2016 U.S. power outage data through association analysis, permutation testing, and regression in search of root correlations with power outage duration to calibrate nationwide power-grid risk management.
+          </p>
+        </article>
+      </section>
+    </section>
+
+    <section id="experience" aria-labelledby="experience-heading">
+      <h2 id="experience-heading">Experience</h2>
 
       <article class="entry">
         <header>
@@ -91,54 +152,6 @@
         </header>
         <p>
           [What the company/project was, what was broken, what you did, what changed. Your words, not resume-speak.]
-        </p>
-      </article>
-
-      <article class="entry">
-        <header>
-          <h3>Other rabbit holes</h3>
-        </header>
-        <ul>
-          <li>
-            [<a href="https://github.com/two-twentyseven/pytorch-chess-bot">chess bot</a>: one sentence on what it is and why you built it]
-          </li>
-          <li>
-            [MTG draft / 17Lands / cube analysis: one sentence on what you looked at]
-          </li>
-          <li>
-            [UC Berkeley youth camps + running coaching: one sentence on roles/scale, only facts you’d stand behind]
-          </li>
-        </ul>
-      </article>
-    </section>
-
-    <section id="with-others" aria-labelledby="with-others-heading">
-      <h2 id="with-others-heading">With others</h2>
-      <p>[One line: this section is collaborative work, not solo.]</p>
-
-      <article class="entry">
-        <header>
-          <h3>Your City in 2080</h3>
-          <p class="meta">
-            <a href="https://yohannkkwon.github.io/DSC106_Final_Project/">live site</a>
-            /
-            <a href="https://github.com/yohannkkwon/DSC106_Final_Project">repo</a>
-          </p>
-        </header>
-        <p>
-          [What the project was, who it was with, what you were trying to show. Your words.]
-        </p>
-      </article>
-
-      <article class="entry">
-        <header>
-          <h3>Power outage analysis</h3>
-          <p class="meta">
-            <a href="https://github.com/two-twentyseven/power-outages-analysis">repo</a>
-          </p>
-        </header>
-        <p>
-          [What the group did and what you care about people knowing. Your words.]
         </p>
       </article>
     </section>
@@ -161,33 +174,76 @@
       </p>
     </section>
 
-    <section id="elsewhere" aria-labelledby="elsewhere-heading">
-      <h2 id="elsewhere-heading">Elsewhere</h2>
-      <p>[One line intro to the links section, or delete this line.]</p>
-      <dl class="elsewhere-list">
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <dl class="contact-list">
         <div>
-          <dt><a href="mailto:twoorthreewords@gmail.com">Email</a></dt>
-          <dd>[when to email you]</dd>
+          <dt>
+            <span class="copy-wrap">
+              <button
+                type="button"
+                class="copy-btn"
+                data-copy="twoorthreewords@gmail.com"
+                aria-label="Copy email address to clipboard">
+                Email
+              </button>
+              <span class="copy-toast" role="status" aria-live="polite" hidden>Copied to Clipboard</span>
+            </span>
+          </dt>
+          <dd>
+            For inquiries belonging to \(A\).
+            <div class="email-proof">
+              <p>
+                Let \(I\) be the set of all inquiries. Let \(P \subseteq I\) be the set of professional inquiries, and let \(U \subseteq I\) be the set of unprofessional inquiries, taken as the relative complement of \(P\) in \(I\):
+              </p>
+              \[
+              U = I \setminus P.
+              \]
+              <p>
+                Define \(A = U \cup P\). Substituting the relative complement,
+              </p>
+              \[
+              \begin{aligned}
+              A &= (I \setminus P) \cup P \\
+                &= I.
+              \end{aligned}
+              \]
+              <p class="proof-end">
+                Hence \(A\) is the set of all inquiries.&nbsp;\(\square\)
+              </p>
+            </div>
+          </dd>
         </div>
         <div>
           <dt><a href="https://www.linkedin.com/in/holden-flett-48a228294/">LinkedIn</a></dt>
-          <dd>[what LinkedIn is for vs this site]</dd>
+          <dd>The organized and polished version of my professional history.</dd>
         </div>
         <div>
           <dt><a href="https://github.com/two-twentyseven">GitHub</a></dt>
-          <dd>[what people will find on your GitHub]</dd>
+          <dd>Neither organized nor polished: a repository of my repositories.</dd>
         </div>
         <div>
-          <dt>Discord <code>.hol</code></dt>
-          <dd>[when to Discord you]</dd>
+          <dt>
+            <span class="copy-wrap">
+              <button
+                type="button"
+                class="copy-btn"
+                data-copy=".hol"
+                aria-label="Copy Discord username to clipboard">
+                Discord
+              </button>
+              <span class="copy-toast" role="status" aria-live="polite" hidden>Copied to Clipboard</span>
+            </span>
+          </dt>
+          <dd>Open DMs if you’d like to talk about running, MTG, chess, math, music, or any epistemic/philosophical/social phenomena weighing on your mind.</dd>
         </div>
         <div>
           <dt><a href="https://www.strava.com/athletes/112953038">Strava</a></dt>
-          <dd>[what Strava is / note that it’s outdated while injured, if still true]</dd>
+          <dd>A wonderful marriage of endurance sports and data. If I’m posting on here, something is going right.</dd>
         </div>
         <div>
           <dt><a href="https://www.albumoftheyear.org/user/westsidematcha/">Album of the Year</a></dt>
-          <dd>[what your AOTY profile is / invite to talk music, if you want]</dd>
+          <dd>A bird’s-eye view of my music taste through some of my favorite albums.</dd>
         </div>
       </dl>
     </section>
@@ -196,5 +252,64 @@
   <footer class="site-footer">
     <p>Holden Flett</p>
   </footer>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.21/dist/katex.min.js" integrity="sha384-Rma6DA2IPUwhNxmrB/7S3Tno0YY7sFu9WSYMCuulLhIqYSGZ2gKCJWIqhBWqMQfh" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.21/dist/contrib/auto-render.min.js" integrity="sha384-hCXGrW6PitJEwbkoStFjeJxv+fSOOQKOPbJxSfM6G5sWZjAyWhXiTIIAmQqnlLlh" crossorigin="anonymous"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      if (window.renderMathInElement) {
+        renderMathInElement(document.body, {
+          delimiters: [
+            { left: "\\[", right: "\\]", display: true },
+            { left: "\\(", right: "\\)", display: false }
+          ],
+          throwOnError: false
+        });
+      }
+
+      function fallbackCopy(text) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "absolute";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand("copy");
+        } finally {
+          document.body.removeChild(ta);
+        }
+      }
+
+      document.querySelectorAll(".copy-btn").forEach(function (btn) {
+        var toast = btn.parentElement.querySelector(".copy-toast");
+        var hideTimer;
+
+        btn.addEventListener("click", function () {
+          var value = btn.getAttribute("data-copy");
+          var showToast = function () {
+            toast.hidden = false;
+            toast.classList.add("is-visible");
+            clearTimeout(hideTimer);
+            hideTimer = setTimeout(function () {
+              toast.classList.remove("is-visible");
+              toast.hidden = true;
+            }, 1800);
+          };
+
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(value).then(showToast).catch(function () {
+              fallbackCopy(value);
+              showToast();
+            });
+          } else {
+            fallbackCopy(value);
+            showToast();
+          }
+        });
+      });
+    });
+  </script>
 </body>
 </html>

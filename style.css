@@ -146,6 +146,7 @@ code {
 .site-nav {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 0.85rem 1.35rem;
   font-family: var(--sans);
   font-size: 0.92rem;
@@ -163,6 +164,38 @@ code {
 .site-nav a:focus-visible {
   color: var(--ink);
   border-bottom-color: var(--ink);
+}
+
+.nav-item.has-menu {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.nav-submenu {
+  list-style: none;
+  margin: 0;
+  padding: 0.45rem 0.65rem;
+  position: absolute;
+  top: calc(100% + 0.35rem);
+  left: 0;
+  min-width: 100%;
+  display: none;
+  flex-direction: column;
+  gap: 0.35rem;
+  background: var(--bg-elevated);
+  border: 1px solid var(--rule);
+  z-index: 5;
+}
+
+.nav-item.has-menu:hover > .nav-submenu,
+.nav-item.has-menu:focus-within > .nav-submenu {
+  display: flex;
+}
+
+.nav-submenu a {
+  white-space: nowrap;
 }
 
 main {
@@ -251,6 +284,28 @@ section p:last-child {
   max-width: var(--wide);
 }
 
+.production-branch {
+  max-width: var(--measure);
+  margin-bottom: 2.25rem;
+  animation: none;
+}
+
+.production-branch:last-child {
+  margin-bottom: 0;
+}
+
+.production-branch > h3 {
+  font-family: var(--sans);
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  color: var(--ink);
+  margin: 0 0 1rem;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
 .entry {
   max-width: var(--measure);
   margin-bottom: 2.4rem;
@@ -263,7 +318,8 @@ section p:last-child {
 .entry:nth-child(5) { animation-delay: 220ms; }
 .entry:nth-child(6) { animation-delay: 260ms; }
 
-.entry h3 {
+.entry h3,
+.entry h4 {
   font-size: 1.28rem;
   font-weight: 600;
   margin: 0 0 0.25rem;
@@ -335,34 +391,134 @@ section p:last-child {
   text-wrap: pretty;
 }
 
-.elsewhere-list {
+.contact-list {
   margin: 1rem 0 0;
   padding: 0;
 }
 
-.elsewhere-list > div {
+.contact-list > div {
   margin-bottom: 1.1rem;
   padding-bottom: 1.1rem;
   border-bottom: 1px solid var(--rule);
 }
 
-.elsewhere-list > div:last-child {
+.contact-list > div:last-child {
   border-bottom: none;
   margin-bottom: 0;
   padding-bottom: 0;
 }
 
-.elsewhere-list dt {
+.contact-list dt {
   font-family: var(--sans);
   font-weight: 600;
   margin-bottom: 0.25rem;
 }
 
-.elsewhere-list dd {
+.contact-list dd {
   margin: 0;
   color: var(--ink-muted);
   text-align: left;
   hyphens: none;
+}
+
+.copy-wrap {
+  position: relative;
+  display: inline-block;
+}
+
+.copy-btn {
+  appearance: none;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  font-family: inherit;
+  font-weight: inherit;
+  color: var(--link);
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-color: var(--link-underline);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  transition: text-decoration-color 160ms ease;
+}
+
+.copy-btn:hover {
+  text-decoration-color: var(--ink);
+}
+
+.copy-btn:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.copy-toast {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 0.45rem);
+  transform: translateX(-50%);
+  white-space: nowrap;
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  background: var(--ink);
+  color: var(--bg);
+  padding: 0.35rem 0.55rem;
+  border-radius: 3px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 160ms ease;
+  z-index: 2;
+}
+
+.copy-toast.is-visible {
+  opacity: 1;
+}
+
+.copy-toast::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 5px solid transparent;
+  border-top-color: var(--ink);
+}
+
+.email-proof {
+  margin-top: 0.65rem;
+  color: var(--ink-muted);
+  font-size: 0.95em;
+  line-height: 1.55;
+}
+
+.email-proof p {
+  margin: 0;
+  text-align: left;
+  hyphens: none;
+  color: inherit;
+}
+
+.email-proof p + .katex-display,
+.email-proof .katex-display + p {
+  margin-top: 0.45rem;
+}
+
+.email-proof .proof-end {
+  margin-top: 0.55rem;
+}
+
+.email-proof .katex-display {
+  margin: 0.45rem 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  text-align: left;
+}
+
+.email-proof .katex-display > .katex {
+  text-align: left;
 }
 
 .writing-lede::first-letter {
