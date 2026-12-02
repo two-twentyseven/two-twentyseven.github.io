@@ -31,13 +31,7 @@
     <nav class="site-nav" aria-label="Primary">
       <a href="#about">About</a>
       <a href="#now">Now</a>
-      <div class="nav-item has-menu">
-        <a href="#production">Production</a>
-        <ul class="nav-submenu">
-          <li><a href="#autopoietic">Autopoietic</a></li>
-          <li><a href="#sympoietic">Sympoietic</a></li>
-        </ul>
-      </div>
+      <a href="#production">Production</a>
       <a href="#experience">Experience</a>
       <a href="writing/">Writing</a>
       <a href="#contact">Contact</a>
@@ -45,46 +39,67 @@
   </header>
 
   <main id="main">
-    <header class="intro">
+    <header class="intro" id="about">
       <h1>Holden Flett</h1>
-      <p class="lede">
-        [2–4 sentences introducing yourself in your own voice: school/major, what you care about working on, what this site is for. Not a LinkedIn headline.]
+      <p class="lede">Hey! I’m Holden.</p>
+      <p>
+        I’m currently in my fourth year of exploring math and machine learning at UCSD through a data science degree. Since representing the world with
+        <a href="https://en.wikipedia.org/wiki/Number" target="_blank" rel="noopener noreferrer">math-applicable mediums</a>
+        is the starting point for solving most large-scale problems, I figured I might as well get good at it. Since my passion for math is a little rawer than pure data science, I’ve succeeded in several honors-level mathematics courses and am currently pursuing a minor in it.
       </p>
-    </header>
+      <p>
+        Outside of academics I spend my free time biking, running, coaching the latter, playing MTG, talking, and solving my favorite games by deconstructing them into soulless digits.
+      </p>
 
-    <section id="about" aria-labelledby="about-heading">
-      <h2 id="about-heading">About</h2>
-      <p>
-        [Where you’re from / where you are now, year in school, major + minor, anything factual about academics you want people to know.]
-      </p>
-      <p>
-        [Life outside school: running, cycling, coaching, board/card games, MTG (Limited/EDH), whatever else. Say it the way you’d say it to a friend.]
-      </p>
-      <p>
-        [How you actually think/work + personality: Socratic debate, skepticism about weak results, whatever you’d stand behind. One short paragraph.]
-      </p>
-    </section>
+      <section id="things-i-like" class="about-subsection" aria-labelledby="things-i-like-heading">
+        <h3 id="things-i-like-heading">Things I like</h3>
+        <ul class="likes-list">
+          <li>(feat. Anderson Paak)</li>
+          <li>YIMBYs</li>
+          <li>\(\mathrm{C_6H_{12}O_6} + 6\,\mathrm{O_2} \rightarrow 6\,\mathrm{CO_2} + 6\,\mathrm{H_2O} + 30\text{–}32\,\mathrm{ATP}\)</li>
+          <li>Civ V</li>
+          <li>Rebecca Guay's <em>Bitterblossom</em></li>
+          <li>Novel analogies</li>
+          <li>2010s sitcoms</li>
+          <li>Education policy design</li>
+          <li>Nxf7</li>
+          <li>Board games that would kill the vibe at a party</li>
+          <li>\(E[X]\)</li>
+          <li>The Norwegian Singles Method</li>
+          <li>Highway 101</li>
+          <li>Long socratic debates</li>
+          <li>Running in Zone 3</li>
+          <li>A good hill</li>
+          <li>Griselda Records (Buffalo, NY)</li>
+          <li>Punchlines</li>
+          <li>Forested trail-running</li>
+          <li><em>Modus ponens</em></li>
+          <li>Well-calibrated priors</li>
+          <li>1-3-5 curveouts</li>
+        </ul>
+      </section>
+    </header>
 
     <section id="now" aria-labelledby="now-heading">
       <h2 id="now-heading">Now</h2>
       <p>
-        [What you’re mostly working on right now.
-        Link: <a href="https://github.com/two-twentyseven/Hearts-NN">Hearts-NN</a>.
-        Why it matters to you / what problem you’re trying to solve. Keep it concrete.]
+        I’m currently working on
+        <a href="https://github.com/two-twentyseven/Hearts-NN" target="_blank" rel="noopener noreferrer">Hearts-NN</a>,
+        a perfect-information neural network for an AlphaZero-style bot for the card game Hearts.
       </p>
       <figure class="pipeline">
         <img
           src="images/hearts-nn-pipeline.png"
-          alt="[short alt text describing the Hearts-NN pipeline diagram]"
+          alt="Hearts-NN pipeline: card sampling produces perfect-information worlds for MCTS"
           width="1200"
           height="675"
           loading="lazy">
         <figcaption>
-          [one-line caption for the diagram, in your words]
+          To deal with hidden information obstructing MCTS, I’ve introduced a card-sampling system to produce perfect-information worlds a bot <em>can</em> search.
         </figcaption>
       </figure>
       <p>
-        [Current status / results / open questions for Hearts-NN. Numbers only if you’d defend them.]
+        Websites like cardgames.io do a fantastic job of providing mid-level AIs to play against, but ultimately fail at creating a challenge for experienced players. Not only do I want to come up with a set of bots that can consistently beat me through risk management and careful play, I also want to eventually learn from them and see if there are untapped strategies humans haven’t discovered.
       </p>
     </section>
 
@@ -96,17 +111,23 @@
 
         <article class="entry">
           <header>
-            <h4>Other rabbit holes</h4>
+            <h4>17Lands Powered Cube Clustering Analysis</h4>
+            <p class="meta">
+              research paper
+              /
+              <a href="files/powered-cube-analysis.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+            </p>
           </header>
-          <ul>
-            <li>
-              [<a href="https://github.com/two-twentyseven/pytorch-chess-bot">chess bot</a>: one sentence on what it is and why you built it]
-            </li>
-            <li>
-              [<a href="files/powered-cube-analysis.pdf" target="_blank" rel="noopener noreferrer">MTG draft / 17Lands / cube analysis</a>: one sentence on what you looked at]
-            </li>
-          </ul>
+          <p>
+            As of November 2025, 17Lands released the first publicly available Vintage Cube dataset with sufficient size to support real statistical conclusions. Inspired by other data scientists within the MTG community, I ran a clustering analysis to better formulate draft strategy. This paper documents my full exploration of the dataset.
+          </p>
         </article>
+
+        <ul class="entry-list">
+          <li>
+            [<a href="https://github.com/two-twentyseven/pytorch-chess-bot" target="_blank" rel="noopener noreferrer">chess bot</a>: one sentence on what it is and why you built it]
+          </li>
+        </ul>
       </section>
 
       <section id="sympoietic" class="production-branch" aria-labelledby="sympoietic-heading">
@@ -116,13 +137,13 @@
           <header>
             <h4>Your City in 2080</h4>
             <p class="meta">
-              <a href="https://yohannkkwon.github.io/DSC106_Final_Project/">live site</a>
+              <a href="https://yohannkkwon.github.io/DSC106_Final_Project/" target="_blank" rel="noopener noreferrer">live site</a>
               /
-              <a href="https://github.com/yohannkkwon/DSC106_Final_Project">repo</a>
+              <a href="https://github.com/yohannkkwon/DSC106_Final_Project" target="_blank" rel="noopener noreferrer">repo</a>
             </p>
           </header>
           <p>
-            Convincing people that they should care about 1–3° temperature increases in 50 years is <em>hard</em>, especially when most people can't tell the difference between a 63° day and a 66° day. We mapped CMIP6 climate model projections into tangible, comprehensible consequences stratified city-by-city to make visualizing climate impact easier and less abstract for a non-technical audience.
+            Climate change is important but convincing people that they should care about 1–3° temperature increases in 50 years is <em>hard</em>, especially when most people can't tell the difference between a 63° day and a 66° day. We mapped CMIP6 climate model projections into tangible, comprehensible consequences stratified city-by-city to make visualizing climate impact easier and less abstract for a non-technical audience.
           </p>
         </article>
 
@@ -130,9 +151,9 @@
           <header>
             <h4>Power outage analysis</h4>
             <p class="meta">
-              <a href="https://jocelynng101.github.io/power-outages-analysis/">live site</a>
+              <a href="https://jocelynng101.github.io/power-outages-analysis/" target="_blank" rel="noopener noreferrer">live site</a>
               /
-              <a href="https://github.com/two-twentyseven/power-outages-analysis">repo</a>
+              <a href="https://github.com/two-twentyseven/power-outages-analysis" target="_blank" rel="noopener noreferrer">repo</a>
             </p>
           </header>
           <p>
@@ -169,7 +190,7 @@
     <section id="writing" aria-labelledby="writing-heading">
       <h2 id="writing-heading">Writing</h2>
       <p>
-        <a href="writing/">[link label]</a>
+        <a href="writing/" target="_blank" rel="noopener noreferrer">[link label]</a>
         [what Writing is for / status, e.g. empty for now, topics you might write about]
       </p>
     </section>
@@ -215,11 +236,11 @@
           </dd>
         </div>
         <div>
-          <dt><a href="https://www.linkedin.com/in/holden-flett-48a228294/">LinkedIn</a></dt>
+          <dt><a href="https://www.linkedin.com/in/holden-flett-48a228294/" target="_blank" rel="noopener noreferrer">LinkedIn</a></dt>
           <dd>The organized and polished version of my professional history.</dd>
         </div>
         <div>
-          <dt><a href="https://github.com/two-twentyseven">GitHub</a></dt>
+          <dt><a href="https://github.com/two-twentyseven" target="_blank" rel="noopener noreferrer">GitHub</a></dt>
           <dd>Neither organized nor polished: a repository of my repositories.</dd>
         </div>
         <div>
@@ -238,11 +259,11 @@
           <dd>Open DMs if you’d like to talk about running, MTG, chess, math, music, or any epistemic/philosophical/social phenomena weighing on your mind.</dd>
         </div>
         <div>
-          <dt><a href="https://www.strava.com/athletes/112953038">Strava</a></dt>
+          <dt><a href="https://www.strava.com/athletes/112953038" target="_blank" rel="noopener noreferrer">Strava</a></dt>
           <dd>A wonderful marriage of endurance sports and data. If I’m posting on here, something is going right.</dd>
         </div>
         <div>
-          <dt><a href="https://www.albumoftheyear.org/user/westsidematcha/">Album of the Year</a></dt>
+          <dt><a href="https://www.albumoftheyear.org/user/westsidematcha/" target="_blank" rel="noopener noreferrer">Album of the Year</a></dt>
           <dd>A bird’s-eye view of my music taste through some of my favorite albums.</dd>
         </div>
       </dl>

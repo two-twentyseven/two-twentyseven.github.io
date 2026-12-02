@@ -166,38 +166,6 @@ code {
   border-bottom-color: var(--ink);
 }
 
-.nav-item.has-menu {
-  position: relative;
-  display: inline-flex;
-  flex-direction: column;
-  align-items: flex-start;
-}
-
-.nav-submenu {
-  list-style: none;
-  margin: 0;
-  padding: 0.45rem 0.65rem;
-  position: absolute;
-  top: calc(100% + 0.35rem);
-  left: 0;
-  min-width: 100%;
-  display: none;
-  flex-direction: column;
-  gap: 0.35rem;
-  background: var(--bg-elevated);
-  border: 1px solid var(--rule);
-  z-index: 5;
-}
-
-.nav-item.has-menu:hover > .nav-submenu,
-.nav-item.has-menu:focus-within > .nav-submenu {
-  display: flex;
-}
-
-.nav-submenu a {
-  white-space: nowrap;
-}
-
 main {
   max-width: var(--wide);
   margin: 0 auto;
@@ -236,18 +204,27 @@ main {
   text-wrap: pretty;
 }
 
-.lede::first-letter {
-  float: left;
-  font-size: 3.4em;
-  line-height: 0.8;
-  padding: 0.08em 0.1em 0 0;
-  font-weight: 700;
-}
 
 .lede-sub {
   margin: 0;
   color: var(--ink-muted);
   font-size: 0.98em;
+}
+
+.intro > p {
+  margin: 0 0 1rem;
+  text-align: justify;
+  hyphens: auto;
+  text-wrap: pretty;
+}
+
+.intro > p:last-of-type {
+  margin-bottom: 0;
+}
+
+.intro > p.lede {
+  font-size: 1.12em;
+  hyphens: none;
 }
 
 section {
@@ -282,6 +259,44 @@ section p:last-child {
 
 #work {
   max-width: var(--wide);
+}
+
+.about-subsection {
+  max-width: var(--measure);
+  margin: 1.75rem 0 0;
+  animation: none;
+}
+
+.about-subsection > h3 {
+  font-family: var(--sans);
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+  margin: 0 0 0.85rem;
+  padding-bottom: 0;
+  border-bottom: none;
+  text-transform: none;
+}
+
+.likes-list {
+  margin: 0;
+  padding-left: 1.2rem;
+  columns: 2;
+  column-gap: 2rem;
+}
+
+.likes-list li {
+  margin-bottom: 0.35rem;
+  break-inside: avoid;
+}
+
+.likes-list li::marker {
+  color: var(--ink-muted);
+}
+
+.likes-list .katex {
+  font-size: 1.05em;
 }
 
 .production-branch {
@@ -335,16 +350,23 @@ section p:last-child {
   hyphens: none !important;
 }
 
-.entry ul {
+.entry ul,
+.entry-list {
   margin: 0.75rem 0 0;
   padding-left: 1.2rem;
 }
 
-.entry li {
+.entry-list {
+  margin-top: 0;
+}
+
+.entry li,
+.entry-list li {
   margin-bottom: 0.45rem;
 }
 
-.entry li::marker {
+.entry li::marker,
+.entry-list li::marker {
   color: var(--ink-muted);
 }
 
@@ -596,16 +618,14 @@ section p:last-child {
 
 @media (max-width: 640px) {
   .lede,
+  .intro > p,
   section p,
   .skills dd {
     text-align: left;
     hyphens: none;
   }
 
-  .lede::first-letter {
-    float: none;
-    font-size: inherit;
-    line-height: inherit;
-    padding: 0;
+  .likes-list {
+    columns: 1;
   }
 }
